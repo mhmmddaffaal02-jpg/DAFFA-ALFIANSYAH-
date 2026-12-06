@@ -1,148 +1,47 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Profil dan catatan perjalanan lari Daffa Alfiansyah.">
-  <title>Daffa Alfiansyah | Kabar Lari</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daffa Alfiansyah</title>
   <style>
-    :root{--blue:#064b83;--blue2:#0b5d9d;--ink:#17212b;--muted:#65717d;--line:#e5e9ed;--paper:#fff;--soft:#f5f7f9}
-    *{box-sizing:border-box}
-    body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.55}
-    a{color:inherit;text-decoration:none}
-    .top{border-bottom:1px solid var(--line);background:#fff}
-    .top-inner{max-width:1160px;margin:auto;padding:17px 22px;display:flex;align-items:center;gap:28px}
-    .brand{font-family:Georgia,serif;font-size:31px;font-weight:700;letter-spacing:-1.3px;color:var(--blue);white-space:nowrap}
-    .brand span{color:#e56b36}
-    .tagline{display:block;font:10px Arial,sans-serif;letter-spacing:1.6px;color:#77818a;margin-top:-3px}
-    .search{margin-left:auto;max-width:470px;width:100%;border:1px solid #d9dfe5;border-radius:4px;padding:11px 14px;color:#87919a;font-size:14px}
-    .nav{background:var(--blue)}
-    .nav-inner{max-width:1160px;margin:auto;padding:0 22px;display:flex;gap:30px;align-items:center;min-height:49px;color:#fff;font-size:14px;font-weight:700;overflow-x:auto;white-space:nowrap}
-    .nav a{padding:14px 0;border-bottom:3px solid transparent}
-    .nav a.active{border-color:#f28b42}
-    main{max-width:1160px;margin:0 auto;padding:22px}
-    .crumb{font-size:13px;color:#71808c;margin:0 0 18px}
-    .layout{display:grid;grid-template-columns:minmax(0,2fr) minmax(260px,.92fr);gap:26px}
-    .hero-img{width:100%;height:440px;object-fit:cover;object-position:50% 45%;display:block;border-radius:3px}
-    .section-tag{display:inline-block;background:var(--blue);color:#fff;padding:4px 11px;border-radius:2px;font-size:12px;font-weight:700;margin-top:14px}
-    h1{font-size:34px;line-height:1.16;letter-spacing:-.7px;margin:10px 0 10px}
-    .dek{font-size:18px;line-height:1.5;color:#3f4b56;margin:0 0 14px}
-    .meta{font-size:13px;color:#78838d;border-bottom:1px solid var(--line);padding-bottom:17px}
-    .side{background:var(--soft);border:1px solid var(--line);padding:17px 19px;align-self:start}
-    .side h2,.section-head{font-size:22px;color:var(--blue);margin:0 0 12px;padding-bottom:9px;border-bottom:2px solid var(--blue)}
-    .side-item{padding:12px 0;border-bottom:1px solid #e0e5e9}
-    .side-item:last-child{border:0}
-    .side-item b{display:block;font-size:15px;line-height:1.35}
-    .side-item small{display:block;color:var(--muted);margin-top:5px}
-    .lower{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(280px,.95fr);gap:25px;margin-top:25px}
-    .story{display:grid;grid-template-columns:150px 1fr;gap:14px;padding:13px 0;border-bottom:1px solid var(--line)}
-    .story img{width:150px;height:105px;object-fit:cover;border-radius:3px}
-    .story h3{font-size:18px;line-height:1.3;margin:2px 0 7px}
-    .story p{font-size:13px;color:var(--muted);margin:0}
-    .profile{border-left:1px solid var(--line);padding-left:22px}
-    .profile-card{display:grid;grid-template-columns:135px 1fr;gap:15px}
-    .profile-card img{width:135px;height:150px;object-fit:cover;border-radius:3px}
-    .profile-card h3{font-size:20px;margin:0 0 8px}
-    .facts{font-size:14px;color:#43505b;margin:0;padding-left:18px}
-    .facts li{margin:5px 0}
-    .profile-copy{font-size:13px;color:#5f6b75;margin:12px 0}
-    .read{color:var(--blue);font-weight:700;font-size:14px}
-    .about{margin-top:28px;padding:20px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-    .about h2{font-size:22px;color:var(--blue);margin:0 0 8px}
-    .about p{max-width:850px;margin:0;color:#4c5964}
-    .ultra{margin-top:30px;display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start}
-    .ultra h2{font-family:Georgia,serif;font-size:28px;line-height:1.2;margin:0 0 12px}
-    .ultra img{width:100%;height:auto;border:1px solid var(--line)}
-    .ultra dl{display:grid;grid-template-columns:auto 1fr;gap:8px 18px;margin:18px 0;border-top:2px solid var(--ink);padding-top:12px}
-    .ultra dt{color:var(--muted)}.ultra dd{margin:0;font-weight:700}
-    figcaption,.cap{font-size:12px;color:var(--muted);margin-top:6px}figure{margin:0}
-    @media(max-width:760px){.ultra{grid-template-columns:1fr}}
-    footer{margin-top:25px;background:#f2f5f7;border-top:1px solid var(--line);padding:22px;text-align:center;color:#68747e;font-size:13px}
-    @media(max-width:760px){
-      .top-inner{gap:12px;flex-wrap:wrap}.brand{font-size:27px}.search{order:3;max-width:none}
-      .nav-inner{gap:22px}.layout,.lower{grid-template-columns:1fr}
-      .hero-img{height:360px}h1{font-size:27px}.dek{font-size:16px}
-      .profile{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:20px}
-      .story{grid-template-columns:115px 1fr}.story img{width:115px;height:92px}.story h3{font-size:16px}
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, sans-serif;
+      background: #0d1117;
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
     }
+    .card {
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 16px;
+      padding: 30px 20px;
+      max-width: 360px;
+      width: 100%;
+    }
+    .foto {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #238636;
+      margin-bottom: 16px;
+    }
+    h1 { font-size: 24px; margin-bottom: 8px; }
+    p { color: #8b949e; }
   </style>
 </head>
 <body>
-  <header class="top">
-    <div class="top-inner">
-      <a class="brand" href="#">KABAR<span>LARI</span><span class="tagline">CERITA DARI SETIAP LANGKAH</span></a>
-    </div>
-  </header>
-  <nav class="nav"><div class="nav-inner">
-    <a href="#" class="active">Beranda</a><a href="#profil">Profil</a><a href="#perjalanan">Perjalanan</a><a href="#ultra">Ultra 50K</a><a href="#catatan">Tentang</a>
-  </div></nav>
-
-  <main>
-    <p class="crumb">Beranda &nbsp;›&nbsp; Lari &nbsp;›&nbsp; Profil Pelari</p>
-    <section class="layout">
-      <article>
-        <img class="hero-img" src="foto-daffa.jpg" alt="Daffa Alfiansyah berlari di area finish sebuah lomba">
-        <span class="section-tag">PROFIL LARI</span>
-        <h1>Daffa Alfiansyah dan Perjalanan Menekuni Lari Jarak Jauh</h1>
-        <p class="dek">Mengenal perjalanan Daffa dalam dunia road running, dari latihan harian hingga membangun daya tahan untuk jarak yang lebih panjang.</p>
-        <div class="meta">Profil &nbsp;·&nbsp; Diperbarui 6 Desember 2026</div>
-      </article>
-      <aside class="side">
-        <h2>Sorotan</h2>
-        <div class="side-item"><b><a href="#ultra">Ultra marathon 50 km, Jakarta ke Bogor</a></b><small>Ultra</small></div>
-        <div class="side-item"><b>Menjaga konsistensi melalui latihan easy run dan long run</b><small>Catatan latihan</small></div>
-        <div class="side-item"><b>Target berikutnya: terus mengembangkan kemampuan 5K</b><small>Perjalanan</small></div>
-      </aside>
-    </section>
-
-    <section class="ultra" id="ultra">
-      <div>
-        <h2>50 kilometer, dari Jakarta ke Bogor</h2>
-        <p>Daffa menempuh ultra marathon 50 km dari Jakarta menuju Bogor. Jaraknya lebih dari sepuluh kali nomor 5K, dan jalurnya pelan-pelan menanjak ke arah selatan.</p>
-        <dl>
-          <dt>Jarak</dt><dd>50 km</dd>
-          <dt>Start</dt><dd>Jakarta</dd>
-          <dt>Finish</dt><dd>Bogor</dd>
-          <dt>Ketinggian</dt><dd>sekitar 17 m ke 267 m</dd>
-        </dl>
-      </div>
-      <figure>
-        <img src="rute-jakarta-bogor.svg" alt="Gambar rute lari dari Jakarta ke Bogor beserta profil elevasi">
-        <figcaption>Digambar dari file GPX rute (panjang di file sekitar 52 km).</figcaption>
-      </figure>
-    </section>
-
-    <section class="lower" id="perjalanan">
-      <div>
-        <h2 class="section-head">Catatan Terbaru</h2>
-        <article class="story">
-          <img src="foto-daffa.jpg" alt="Daffa Alfiansyah berlari di area finish sebuah lomba">
-          <div><h3>Membangun Konsistensi dalam Latihan Lari</h3><p>Catatan tentang proses latihan, pengaturan intensitas, dan menjaga rutinitas berlari.</p></div>
-        </article>
-        <article class="story">
-          <img src="foto-daffa.jpg" alt="Daffa Alfiansyah berlari di area finish sebuah lomba">
-          <div><h3>Mengenal Perjalanan Daffa di Nomor 5K</h3><p>Catatan personal best 5K dan proses pengembangan kemampuan berlari.</p></div>
-        </article>
-      </div>
-
-      <aside class="profile" id="profil">
-        <h2 class="section-head">Profil</h2>
-        <div class="profile-card">
-          <img src="foto-daffa.jpg" alt="Daffa Alfiansyah berlari di area finish sebuah lomba">
-          <div><h3>Daffa Alfiansyah</h3>
-            <ul class="facts"><li>Road &amp; ultra runner</li><li>Indonesia</li><li>PB 5K: 24:53</li></ul>
-          </div>
-        </div>
-        <p class="profile-copy">Daffa Alfiansyah memiliki minat pada road running dan lari jarak jauh. Ia terus mengembangkan kemampuan melalui latihan yang konsisten.</p>
-        <a class="read" href="#catatan">Baca profil lengkap →</a>
-      </aside>
-    </section>
-
-    <section class="about" id="catatan">
-      <h2>Tentang Daffa Alfiansyah</h2>
-      <p>Daffa Alfiansyah adalah pelari yang berfokus pada road running. Ia menikmati proses latihan, mulai dari easy run, sesi kualitas, hingga long run. Baginya, perkembangan dibangun melalui konsistensi dan evaluasi dari setiap sesi.</p>
-    </section>
-  </main>
-  <footer>© 2026 Daffa Alfiansyah · KabarLari</footer>
+  <div class="card">
+    <img class="foto" src="dapa.jpg" alt="Foto Daffa">
+    <h1>Daffa Alfiansyah</h1>
+    <p>Selamat datang di website saya</p>
+  </div>
 </body>
 </html>
