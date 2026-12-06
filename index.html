@@ -23,7 +23,7 @@
     main{max-width:1160px;margin:0 auto;padding:22px}
     .crumb{font-size:13px;color:#71808c;margin:0 0 18px}
     .layout{display:grid;grid-template-columns:minmax(0,2fr) minmax(260px,.92fr);gap:26px}
-    .hero-img{width:100%;height:365px;object-fit:cover;display:block;border-radius:3px}
+    .hero-img{width:100%;height:440px;object-fit:cover;object-position:50% 45%;display:block;border-radius:3px}
     .section-tag{display:inline-block;background:var(--blue);color:#fff;padding:4px 11px;border-radius:2px;font-size:12px;font-weight:700;margin-top:14px}
     h1{font-size:34px;line-height:1.16;letter-spacing:-.7px;margin:10px 0 10px}
     .dek{font-size:18px;line-height:1.5;color:#3f4b56;margin:0 0 14px}
@@ -50,11 +50,18 @@
     .about{margin-top:28px;padding:20px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
     .about h2{font-size:22px;color:var(--blue);margin:0 0 8px}
     .about p{max-width:850px;margin:0;color:#4c5964}
+    .ultra{margin-top:30px;display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start}
+    .ultra h2{font-family:Georgia,serif;font-size:28px;line-height:1.2;margin:0 0 12px}
+    .ultra img{width:100%;height:auto;border:1px solid var(--line)}
+    .ultra dl{display:grid;grid-template-columns:auto 1fr;gap:8px 18px;margin:18px 0;border-top:2px solid var(--ink);padding-top:12px}
+    .ultra dt{color:var(--muted)}.ultra dd{margin:0;font-weight:700}
+    figcaption,.cap{font-size:12px;color:var(--muted);margin-top:6px}figure{margin:0}
+    @media(max-width:760px){.ultra{grid-template-columns:1fr}}
     footer{margin-top:25px;background:#f2f5f7;border-top:1px solid var(--line);padding:22px;text-align:center;color:#68747e;font-size:13px}
     @media(max-width:760px){
       .top-inner{gap:12px;flex-wrap:wrap}.brand{font-size:27px}.search{order:3;max-width:none}
       .nav-inner{gap:22px}.layout,.lower{grid-template-columns:1fr}
-      .hero-img{height:245px}h1{font-size:27px}.dek{font-size:16px}
+      .hero-img{height:360px}h1{font-size:27px}.dek{font-size:16px}
       .profile{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:20px}
       .story{grid-template-columns:115px 1fr}.story img{width:115px;height:92px}.story h3{font-size:16px}
     }
@@ -64,40 +71,56 @@
   <header class="top">
     <div class="top-inner">
       <a class="brand" href="#">KABAR<span>LARI</span><span class="tagline">CERITA DARI SETIAP LANGKAH</span></a>
-      <div class="search">Cari berita, topik, atau nama...</div>
     </div>
   </header>
   <nav class="nav"><div class="nav-inner">
-    <a href="#" class="active">Beranda</a><a href="#profil">Profil</a><a href="#perjalanan">Perjalanan</a><a href="#catatan">Catatan Lari</a>
+    <a href="#" class="active">Beranda</a><a href="#profil">Profil</a><a href="#perjalanan">Perjalanan</a><a href="#ultra">Ultra 50K</a><a href="#catatan">Tentang</a>
   </div></nav>
 
   <main>
     <p class="crumb">Beranda &nbsp;›&nbsp; Lari &nbsp;›&nbsp; Profil Pelari</p>
     <section class="layout">
       <article>
-        <img class="hero-img" src="assets/runner-road-race.jpg" alt="Pelari mengikuti lomba lari jalan raya">
+        <img class="hero-img" src="foto-daffa.jpg" alt="Daffa Alfiansyah berlari di area finish sebuah lomba">
         <span class="section-tag">PROFIL LARI</span>
         <h1>Daffa Alfiansyah dan Perjalanan Menekuni Lari Jarak Jauh</h1>
         <p class="dek">Mengenal perjalanan Daffa dalam dunia road running, dari latihan harian hingga membangun daya tahan untuk jarak yang lebih panjang.</p>
-        <div class="meta">Profil &nbsp;·&nbsp; Diperbarui 29 November 2026</div>
+        <div class="meta">Profil &nbsp;·&nbsp; Diperbarui 6 Desember 2026</div>
       </article>
       <aside class="side">
         <h2>Sorotan</h2>
-        <div class="side-item"><b>Road running menjadi fokus utama perjalanan lari</b><small>Profil pelari</small></div>
+        <div class="side-item"><b><a href="#ultra">Ultra marathon 50 km, Jakarta ke Bogor</a></b><small>Ultra</small></div>
         <div class="side-item"><b>Menjaga konsistensi melalui latihan easy run dan long run</b><small>Catatan latihan</small></div>
         <div class="side-item"><b>Target berikutnya: terus mengembangkan kemampuan 5K</b><small>Perjalanan</small></div>
       </aside>
+    </section>
+
+    <section class="ultra" id="ultra">
+      <div>
+        <h2>50 kilometer, dari Jakarta ke Bogor</h2>
+        <p>Daffa menempuh ultra marathon 50 km dari Jakarta menuju Bogor. Jaraknya lebih dari sepuluh kali nomor 5K, dan jalurnya pelan-pelan menanjak ke arah selatan.</p>
+        <dl>
+          <dt>Jarak</dt><dd>50 km</dd>
+          <dt>Start</dt><dd>Jakarta</dd>
+          <dt>Finish</dt><dd>Bogor</dd>
+          <dt>Ketinggian</dt><dd>sekitar 17 m ke 267 m</dd>
+        </dl>
+      </div>
+      <figure>
+        <img src="rute-jakarta-bogor.svg" alt="Gambar rute lari dari Jakarta ke Bogor beserta profil elevasi">
+        <figcaption>Digambar dari file GPX rute (panjang di file sekitar 52 km).</figcaption>
+      </figure>
     </section>
 
     <section class="lower" id="perjalanan">
       <div>
         <h2 class="section-head">Catatan Terbaru</h2>
         <article class="story">
-          <img src="assets/runner-road-race.jpg" alt="Suasana lomba lari jalan raya">
+          <img src="foto-daffa.jpg" alt="Daffa Alfiansyah berlari di area finish sebuah lomba">
           <div><h3>Membangun Konsistensi dalam Latihan Lari</h3><p>Catatan tentang proses latihan, pengaturan intensitas, dan menjaga rutinitas berlari.</p></div>
         </article>
         <article class="story">
-          <img src="assets/runner-road-race.jpg" alt="Pelari di lintasan jalan raya">
+          <img src="foto-daffa.jpg" alt="Daffa Alfiansyah berlari di area finish sebuah lomba">
           <div><h3>Mengenal Perjalanan Daffa di Nomor 5K</h3><p>Catatan personal best 5K dan proses pengembangan kemampuan berlari.</p></div>
         </article>
       </div>
@@ -105,9 +128,9 @@
       <aside class="profile" id="profil">
         <h2 class="section-head">Profil</h2>
         <div class="profile-card">
-          <img src="assets/runner-road-race.jpg" alt="Ilustrasi suasana pelari road running">
+          <img src="foto-daffa.jpg" alt="Daffa Alfiansyah berlari di area finish sebuah lomba">
           <div><h3>Daffa Alfiansyah</h3>
-            <ul class="facts"><li>Road Runner</li><li>Indonesia</li><li>PB 5K: 24:53</li></ul>
+            <ul class="facts"><li>Road &amp; ultra runner</li><li>Indonesia</li><li>PB 5K: 24:53</li></ul>
           </div>
         </div>
         <p class="profile-copy">Daffa Alfiansyah memiliki minat pada road running dan lari jarak jauh. Ia terus mengembangkan kemampuan melalui latihan yang konsisten.</p>
